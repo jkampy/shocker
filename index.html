@@ -58,7 +58,7 @@ input:focus-visible,button:focus-visible,.row:focus-visible{outline:3px solid va
 .roster tr.hit td{background:color-mix(in srgb,var(--orange) 18%,transparent)}
 .roster input{background:var(--bg);color:var(--ink);border-color:var(--line);min-height:40px}
 .roster input[type=number]{width:72px;text-align:right}
-.tot td{font-weight:700;border-bottom:0}
+.tot td{font-weight:700;border-bottom:0}.stk{font-weight:700}.stk.w{color:#d94f00}.stk.l{color:var(--mute)}
 .hist table{width:100%;border-collapse:collapse;margin-top:6px}.hist th,.hist td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left}.hist th{font-size:13px;color:var(--mute);font-weight:600}.hist .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.hist details{border-top:1px solid var(--line);padding:6px 0}.hist summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;font-weight:700}.hist summary b{font:500 20px Oswald,sans-serif;color:var(--orange)}
 .empty{padding:24px 18px;color:#a7a39b}
 .tools{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
@@ -116,84 +116,96 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:24px 16px 40px
      "w": 5,
      "l": 2,
      "b": 0,
-     "espn": "DUKE"
+     "espn": "DUKE",
+     "s": "W2"
     },
     {
      "name": "Ohio State",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "OSU"
+     "espn": "OSU",
+     "s": "W1"
     },
     {
      "name": "Grand Canyon",
      "w": 7,
      "l": 0,
      "b": 0,
-     "espn": "GCU"
+     "espn": "GCU",
+     "s": "W7"
     },
     {
      "name": "Marquette",
      "w": 4,
      "l": 4,
      "b": 0,
-     "espn": "MARQ"
+     "espn": "MARQ",
+     "s": "L2"
     },
     {
      "name": "West Virginia",
      "w": 5,
      "l": 2,
      "b": 0,
-     "espn": "WVU"
+     "espn": "WVU",
+     "s": "W1"
     },
     {
      "name": "Auburn",
      "w": 4,
      "l": 3,
      "b": 0,
-     "espn": "AUB"
+     "espn": "AUB",
+     "s": "W1"
     },
     {
      "name": "Baylor",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "BAY"
+     "espn": "BAY",
+     "s": "L2"
     },
     {
      "name": "Troy",
      "w": 3,
      "l": 5,
      "b": 0,
-     "espn": "TROY"
+     "espn": "TROY",
+     "s": "L1"
     },
     {
      "name": "LSU",
      "w": 8,
      "l": 0,
      "b": 0,
-     "espn": "LSU"
+     "espn": "LSU",
+     "s": "W8"
     },
     {
      "name": "Central Arkansas",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "CARK"
+     "espn": "CARK",
+     "s": "W3"
     },
     {
      "name": "Xavier",
      "w": 6,
      "l": 2,
      "b": 0,
-     "espn": "XAV"
+     "espn": "XAV",
+     "s": "L1"
     },
     {
      "name": "George Mason",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "GMU"
+     "espn": "GMU",
+     "s": "W4"
     }
    ]
   },
@@ -205,84 +217,96 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:24px 16px 40px
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "FLA"
+     "espn": "FLA",
+     "s": "W2"
     },
     {
      "name": "Tennessee",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "TENN"
+     "espn": "TENN",
+     "s": "L1"
     },
     {
      "name": "Miami",
      "w": 7,
      "l": 2,
      "b": 0,
-     "espn": "MIA"
+     "espn": "MIA",
+     "s": "W2"
     },
     {
      "name": "Wisconsin",
      "w": 5,
      "l": 2,
      "b": 0,
-     "espn": "WIS"
+     "espn": "WIS",
+     "s": "W1"
     },
     {
      "name": "Murray State",
      "w": 6,
      "l": 1,
      "b": 0,
-     "espn": "MUR"
+     "espn": "MUR",
+     "s": "W1"
     },
     {
      "name": "Cincinnati",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "CIN"
+     "espn": "CIN",
+     "s": "W5"
     },
     {
      "name": "Santa Clara",
      "w": 7,
      "l": 2,
      "b": 0,
-     "espn": "SCU"
+     "espn": "SCU",
+     "s": "W1"
     },
     {
      "name": "Minnesota",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "MINN"
+     "espn": "MINN",
+     "s": "L1"
     },
     {
      "name": "UC San Diego",
      "w": 4,
      "l": 3,
      "b": 0,
-     "espn": "UCSD"
+     "espn": "UCSD",
+     "s": "W1"
     },
     {
      "name": "South Florida",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "USF"
+     "espn": "USF",
+     "s": "W2"
     },
     {
      "name": "Kent State",
      "w": 4,
      "l": 3,
      "b": 0,
-     "espn": "KENT"
+     "espn": "KENT",
+     "s": "W3"
     },
     {
      "name": "SMU",
      "w": 6,
      "l": 2,
      "b": 0,
-     "espn": "SMU"
+     "espn": "SMU",
+     "s": "L2"
     }
    ]
   },
@@ -294,84 +318,96 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:24px 16px 40px
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "ILL"
+     "espn": "ILL",
+     "s": "W5"
     },
     {
      "name": "Virginia",
      "w": 9,
      "l": 0,
      "b": 0,
-     "espn": "UVA"
+     "espn": "UVA",
+     "s": "W9"
     },
     {
      "name": "UCLA",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "UCLA"
+     "espn": "UCLA",
+     "s": "W1"
     },
     {
      "name": "New Mexico",
      "w": 5,
      "l": 2,
      "b": 0,
-     "espn": "UNM"
+     "espn": "UNM",
+     "s": "W2"
     },
     {
      "name": "UC Santa Barbara",
      "w": 7,
      "l": 0,
      "b": 0,
-     "espn": "UCSB"
+     "espn": "UCSB",
+     "s": "W7"
     },
     {
      "name": "Akron",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "AKR"
+     "espn": "AKR",
+     "s": "L1"
     },
     {
      "name": "Furman",
      "w": 8,
      "l": 1,
      "b": 0,
-     "espn": "FUR"
+     "espn": "FUR",
+     "s": "W4"
     },
     {
      "name": "UIC",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "UIC"
+     "espn": "UIC",
+     "s": "W1"
     },
     {
      "name": "Western Kentucky",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "WKU"
+     "espn": "WKU",
+     "s": "L1"
     },
     {
      "name": "Stephen F. Austin",
      "w": 6,
      "l": 1,
      "b": 0,
-     "espn": "SFA"
+     "espn": "SFA",
+     "s": "W3"
     },
     {
      "name": "St. Thomas",
      "w": 5,
      "l": 6,
      "b": 0,
-     "espn": "STMN"
+     "espn": "STMN",
+     "s": "L3"
     },
     {
      "name": "Tarleton State",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "TAR"
+     "espn": "TAR",
+     "s": "W1"
     }
    ]
   },
@@ -383,84 +419,96 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:24px 16px 40px
      "w": 5,
      "l": 2,
      "b": 0,
-     "espn": "GONZ"
+     "espn": "GONZ",
+     "s": "L1"
     },
     {
      "name": "Saint Louis",
      "w": 4,
      "l": 4,
      "b": 0,
-     "espn": "SLU"
+     "espn": "SLU",
+     "s": "L1"
     },
     {
      "name": "Saint Mary's",
      "w": 7,
      "l": 2,
      "b": 0,
-     "espn": "SMC"
+     "espn": "SMC",
+     "s": "L1"
     },
     {
      "name": "Wichita State",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "WICH"
+     "espn": "WICH",
+     "s": "W6"
     },
     {
      "name": "Liberty",
      "w": 5,
      "l": 4,
      "b": 0,
-     "espn": "LIB"
+     "espn": "LIB",
+     "s": "L1"
     },
     {
      "name": "Harvard",
      "w": 3,
      "l": 6,
      "b": 0,
-     "espn": "HARV"
+     "espn": "HARV",
+     "s": "L2"
     },
     {
      "name": "Iowa",
      "w": 5,
      "l": 2,
      "b": 0,
-     "espn": "IOWA"
+     "espn": "IOWA",
+     "s": "W3"
     },
     {
      "name": "Vermont",
      "w": 3,
      "l": 7,
      "b": 0,
-     "espn": "UVM"
+     "espn": "UVM",
+     "s": "L4"
     },
     {
      "name": "Virginia Tech",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "VT"
+     "espn": "VT",
+     "s": "W1"
     },
     {
      "name": "East Tennessee State",
      "w": 4,
      "l": 4,
      "b": 0,
-     "espn": "ETSU"
+     "espn": "ETSU",
+     "s": "W1"
     },
     {
      "name": "Charleston",
      "w": 6,
      "l": 2,
      "b": 0,
-     "espn": "COFC"
+     "espn": "COFC",
+     "s": "W2"
     },
     {
      "name": "Bethune-Cookman",
      "w": 1,
      "l": 7,
      "b": 0,
-     "espn": "BCU"
+     "espn": "BCU",
+     "s": "L3"
     }
    ]
   },
@@ -472,84 +520,96 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:24px 16px 40px
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "ARIZ"
+     "espn": "ARIZ",
+     "s": "W7"
     },
     {
      "name": "St. John's",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "SJU"
+     "espn": "SJU",
+     "s": "W1"
     },
     {
      "name": "Michigan",
      "w": 4,
      "l": 4,
      "b": 0,
-     "espn": "MICH"
+     "espn": "MICH",
+     "s": "W1"
     },
     {
      "name": "North Carolina",
      "w": 5,
      "l": 2,
      "b": 0,
-     "espn": "UNC"
+     "espn": "UNC",
+     "s": "L1"
     },
     {
      "name": "Missouri",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "MIZ"
+     "espn": "MIZ",
+     "s": "W6"
     },
     {
      "name": "TCU",
      "w": 6,
      "l": 2,
      "b": 0,
-     "espn": "TCU"
+     "espn": "TCU",
+     "s": "W1"
     },
     {
      "name": "Georgia",
      "w": 6,
      "l": 2,
      "b": 0,
-     "espn": "UGA"
+     "espn": "UGA",
+     "s": "L2"
     },
     {
      "name": "NC State",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "NCSU"
+     "espn": "NCSU",
+     "s": "W2"
     },
     {
      "name": "Arizona State",
      "w": 5,
      "l": 2,
      "b": 0,
-     "espn": "ASU"
+     "espn": "ASU",
+     "s": "L2"
     },
     {
      "name": "Queens",
      "w": 3,
      "l": 5,
      "b": 0,
-     "espn": "QUC"
+     "espn": "QUC",
+     "s": "L3"
     },
     {
      "name": "Binghamton",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "BING"
+     "espn": "BING",
+     "s": "W2"
     },
     {
      "name": "Fairfield",
      "w": 6,
      "l": 2,
      "b": 0,
-     "espn": "FAIR"
+     "espn": "FAIR",
+     "s": "W5"
     }
    ]
   },
@@ -561,84 +621,96 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:24px 16px 40px
      "w": 4,
      "l": 2,
      "b": 0,
-     "espn": "CONN"
+     "espn": "CONN",
+     "s": "L2"
     },
     {
      "name": "Louisville",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "LOU"
+     "espn": "LOU",
+     "s": "W5"
     },
     {
      "name": "Vanderbilt",
      "w": 8,
      "l": 0,
      "b": 0,
-     "espn": "VAN"
+     "espn": "VAN",
+     "s": "W8"
     },
     {
      "name": "VCU",
      "w": 5,
      "l": 2,
      "b": 0,
-     "espn": "VCU"
+     "espn": "VCU",
+     "s": "W2"
     },
     {
      "name": "Villanova",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "VILL"
+     "espn": "VILL",
+     "s": "L1"
     },
     {
      "name": "UC Irvine",
      "w": 4,
      "l": 3,
      "b": 0,
-     "espn": "UCI"
+     "espn": "UCI",
+     "s": "W1"
     },
     {
      "name": "Miami (OH)",
      "w": 6,
      "l": 0,
      "b": 0,
-     "espn": "M-OH"
+     "espn": "M-OH",
+     "s": "W6"
     },
     {
      "name": "James Madison",
      "w": 6,
      "l": 2,
      "b": 0,
-     "espn": "JMU"
+     "espn": "JMU",
+     "s": "W6"
     },
     {
      "name": "Pennsylvania",
      "w": 5,
      "l": 4,
      "b": 0,
-     "espn": "PENN"
+     "espn": "PENN",
+     "s": "W1"
     },
     {
      "name": "North Dakota State",
      "w": 3,
      "l": 8,
      "b": 0,
-     "espn": "NDSU"
+     "espn": "NDSU",
+     "s": "L3"
     },
     {
      "name": "Arkansas State",
      "w": 7,
      "l": 2,
      "b": 0,
-     "espn": "ARST"
+     "espn": "ARST",
+     "s": "W6"
     },
     {
      "name": "Oregon State",
      "w": 9,
      "l": 0,
      "b": 0,
-     "espn": "ORST"
+     "espn": "ORST",
+     "s": "W9"
     }
    ]
   },
@@ -650,84 +722,96 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:24px 16px 40px
      "w": 4,
      "l": 3,
      "b": 0,
-     "espn": "ARK"
+     "espn": "ARK",
+     "s": "L1"
     },
     {
      "name": "Texas Tech",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "TTU"
+     "espn": "TTU",
+     "s": "W2"
     },
     {
      "name": "Indiana",
      "w": 8,
      "l": 0,
      "b": 0,
-     "espn": "IU"
+     "espn": "IU",
+     "s": "W8"
     },
     {
      "name": "USC",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "USC"
+     "espn": "USC",
+     "s": "L1"
     },
     {
      "name": "Maryland",
      "w": 3,
      "l": 5,
      "b": 0,
-     "espn": "MD"
+     "espn": "MD",
+     "s": "L3"
     },
     {
      "name": "Florida State",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "FSU"
+     "espn": "FSU",
+     "s": "W5"
     },
     {
      "name": "Colorado State",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "CSU"
+     "espn": "CSU",
+     "s": "W1"
     },
     {
      "name": "Nevada",
      "w": 6,
      "l": 2,
      "b": 0,
-     "espn": "NEV"
+     "espn": "NEV",
+     "s": "W4"
     },
     {
      "name": "Tulsa",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "TLSA"
+     "espn": "TLSA",
+     "s": "W1"
     },
     {
      "name": "UNLV",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "UNLV"
+     "espn": "UNLV",
+     "s": "W2"
     },
     {
      "name": "Belmont",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "BEL"
+     "espn": "BEL",
+     "s": "L2"
     },
     {
      "name": "Ohio",
      "w": 4,
      "l": 2,
      "b": 0,
-     "espn": "OHIO"
+     "espn": "OHIO",
+     "s": "L1"
     }
    ]
   },
@@ -739,84 +823,96 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:24px 16px 40px
      "w": 6,
      "l": 1,
      "b": 0,
-     "espn": "MSU"
+     "espn": "MSU",
+     "s": "W2"
     },
     {
      "name": "Texas",
      "w": 8,
      "l": 0,
      "b": 0,
-     "espn": "TEX"
+     "espn": "TEX",
+     "s": "W8"
     },
     {
      "name": "Kentucky",
      "w": 4,
      "l": 3,
      "b": 0,
-     "espn": "UK"
+     "espn": "UK",
+     "s": "L2"
     },
     {
      "name": "BYU",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "BYU"
+     "espn": "BYU",
+     "s": "W1"
     },
     {
      "name": "Utah State",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "USU"
+     "espn": "USU",
+     "s": "L1"
     },
     {
      "name": "Illinois State",
      "w": 4,
      "l": 4,
      "b": 0,
-     "espn": "ILST"
+     "espn": "ILST",
+     "s": "W1"
     },
     {
      "name": "Clemson",
      "w": 4,
      "l": 4,
      "b": 0,
-     "espn": "CLEM"
+     "espn": "CLEM",
+     "s": "L3"
     },
     {
      "name": "Wright State",
      "w": 6,
      "l": 2,
      "b": 0,
-     "espn": "WRST"
+     "espn": "WRST",
+     "s": "L2"
     },
     {
      "name": "Ole Miss",
      "w": 6,
      "l": 1,
      "b": 0,
-     "espn": "MISS"
+     "espn": "MISS",
+     "s": "L1"
     },
     {
      "name": "Oregon",
      "w": 4,
      "l": 3,
      "b": 0,
-     "espn": "ORE"
+     "espn": "ORE",
+     "s": "W1"
     },
     {
      "name": "Robert Morris",
      "w": 2,
      "l": 6,
      "b": 0,
-     "espn": "RMU"
+     "espn": "RMU",
+     "s": "L2"
     },
     {
      "name": "Providence",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "PROV"
+     "espn": "PROV",
+     "s": "L2"
     }
    ]
   },
@@ -828,84 +924,96 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:24px 16px 40px
      "w": 8,
      "l": 0,
      "b": 0,
-     "espn": "HPU"
+     "espn": "HPU",
+     "s": "W8"
     },
     {
      "name": "McNeese",
      "w": 3,
      "l": 2,
      "b": 0,
-     "espn": "MCN"
+     "espn": "MCN",
+     "s": "W1"
     },
     {
      "name": "Howard",
      "w": 4,
      "l": 4,
      "b": 0,
-     "espn": "HOW"
+     "espn": "HOW",
+     "s": "L1"
     },
     {
      "name": "UNC Wilmington",
      "w": 8,
      "l": 1,
      "b": 0,
-     "espn": "UNCW"
+     "espn": "UNCW",
+     "s": "W4"
     },
     {
      "name": "Long Island University",
      "w": 1,
      "l": 7,
      "b": 0,
-     "espn": "LIU"
+     "espn": "LIU",
+     "s": "L1"
     },
     {
      "name": "Lipscomb",
      "w": 4,
      "l": 6,
      "b": 0,
-     "espn": "LIP"
+     "espn": "LIP",
+     "s": "L2"
     },
     {
      "name": "Montana State",
      "w": 3,
      "l": 4,
      "b": 0,
-     "espn": "MTST"
+     "espn": "MTST",
+     "s": "W1"
     },
     {
      "name": "Tennessee State",
      "w": 2,
      "l": 4,
      "b": 0,
-     "espn": "TNST"
+     "espn": "TNST",
+     "s": "L3"
     },
     {
      "name": "Austin Peay",
      "w": 3,
      "l": 4,
      "b": 0,
-     "espn": "APSU"
+     "espn": "APSU",
+     "s": "L2"
     },
     {
      "name": "Colgate",
      "w": 5,
      "l": 4,
      "b": 0,
-     "espn": "COLG"
+     "espn": "COLG",
+     "s": "W5"
     },
     {
      "name": "Iona",
      "w": 3,
      "l": 6,
      "b": 0,
-     "espn": "IONA"
+     "espn": "IONA",
+     "s": "L2"
     },
     {
      "name": "Merrimack",
      "w": 3,
      "l": 5,
      "b": 0,
-     "espn": "MRMK"
+     "espn": "MRMK",
+     "s": "L1"
     }
    ]
   },
@@ -917,84 +1025,96 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:24px 16px 40px
      "w": 8,
      "l": 0,
      "b": 0,
-     "espn": "HOU"
+     "espn": "HOU",
+     "s": "W8"
     },
     {
      "name": "Kansas",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "KU"
+     "espn": "KU",
+     "s": "W2"
     },
     {
      "name": "Purdue",
      "w": 4,
      "l": 4,
      "b": 0,
-     "espn": "PUR"
+     "espn": "PUR",
+     "s": "L2"
     },
     {
      "name": "Texas A&M",
      "w": 7,
      "l": 1,
      "b": 0,
-     "espn": "TA&M"
+     "espn": "TA&M",
+     "s": "W1"
     },
     {
      "name": "Creighton",
      "w": 7,
      "l": 2,
      "b": 0,
-     "espn": "CREI"
+     "espn": "CREI",
+     "s": "L1"
     },
     {
      "name": "Oklahoma",
      "w": 5,
      "l": 2,
      "b": 0,
-     "espn": "OU"
+     "espn": "OU",
+     "s": "W1"
     },
     {
      "name": "Memphis",
      "w": 6,
      "l": 2,
      "b": 0,
-     "espn": "MEM"
+     "espn": "MEM",
+     "s": "L1"
     },
     {
      "name": "Dayton",
      "w": 4,
      "l": 4,
      "b": 0,
-     "espn": "DAY"
+     "espn": "DAY",
+     "s": "W1"
     },
     {
      "name": "Wake Forest",
      "w": 6,
      "l": 2,
      "b": 0,
-     "espn": "WAKE"
+     "espn": "WAKE",
+     "s": "L1"
     },
     {
      "name": "San Francisco",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "SF"
+     "espn": "SF",
+     "s": "W1"
     },
     {
      "name": "UAB",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "UAB"
+     "espn": "UAB",
+     "s": "W1"
     },
     {
      "name": "Samford",
      "w": 5,
      "l": 2,
      "b": 0,
-     "espn": "SAM"
+     "espn": "SAM",
+     "s": "W4"
     }
    ]
   },
@@ -1006,84 +1126,96 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:24px 16px 40px
      "w": 4,
      "l": 3,
      "b": 0,
-     "espn": "ISU"
+     "espn": "ISU",
+     "s": "L2"
     },
     {
      "name": "Alabama",
      "w": 6,
      "l": 2,
      "b": 0,
-     "espn": "ALA"
+     "espn": "ALA",
+     "s": "L1"
     },
     {
      "name": "Nebraska",
      "w": 7,
      "l": 0,
      "b": 0,
-     "espn": "NEB"
+     "espn": "NEB",
+     "s": "W7"
     },
     {
      "name": "San Diego State",
      "w": 6,
      "l": 2,
      "b": 0,
-     "espn": "SDSU"
+     "espn": "SDSU",
+     "s": "L1"
     },
     {
      "name": "Boise State",
      "w": 7,
      "l": 2,
      "b": 0,
-     "espn": "BOIS"
+     "espn": "BOIS",
+     "s": "W4"
     },
     {
      "name": "Princeton",
      "w": 6,
      "l": 3,
      "b": 0,
-     "espn": "PRIN"
+     "espn": "PRIN",
+     "s": "W1"
     },
     {
      "name": "Drake",
      "w": 5,
      "l": 4,
      "b": 0,
-     "espn": "DRKE"
+     "espn": "DRKE",
+     "s": "L1"
     },
     {
      "name": "Louisiana Tech",
      "w": 5,
      "l": 3,
      "b": 0,
-     "espn": "LT"
+     "espn": "LT",
+     "s": "L1"
     },
     {
      "name": "Bradley",
      "w": 3,
      "l": 5,
      "b": 0,
-     "espn": "BRAD"
+     "espn": "BRAD",
+     "s": "L3"
     },
     {
      "name": "Toledo",
      "w": 3,
      "l": 4,
      "b": 0,
-     "espn": "TOL"
+     "espn": "TOL",
+     "s": "L1"
     },
     {
      "name": "Quinnipiac",
      "w": 3,
      "l": 5,
      "b": 0,
-     "espn": "QUIN"
+     "espn": "QUIN",
+     "s": "L1"
     },
     {
      "name": "South Dakota State",
      "w": 5,
      "l": 4,
      "b": 0,
-     "espn": "SDST"
+     "espn": "SDST",
+     "s": "L4"
     }
    ]
   }
@@ -1454,12 +1586,12 @@ function render(){
       const hit=ql&&t.name.toLowerCase().includes(ql)?' class="hit"':'';
       return editing
       ?`<tr><td><input type="text" aria-label="Team name" value="${esc(t.name)}" data-m="${x.i}" data-t="${t.j}" data-f="name"></td>${['w','l','b'].map(f=>`<td class="n"><input type="number" min="0" inputmode="numeric" aria-label="${esc(t.name)} ${f==='w'?'wins':f==='l'?'losses':'bonus'}" value="${int(t[f])}" data-m="${x.i}" data-t="${t.j}" data-f="${f}"></td>`).join('')}</tr>`
-      :`<tr${hit}><td>${esc(t.name)}</td><td class="n">${int(t.w)}</td><td class="n">${int(t.l)}</td><td class="n">${int(t.b)||'–'}</td></tr>`}).join('');
+      :`<tr${hit}><td>${esc(t.name)}</td><td class="n">${int(t.w)}</td><td class="n">${int(t.l)}</td><td class="n">${int(t.b)||'–'}</td><td class="n stk ${String(t.s||'').startsWith('W')?'w':'l'}">${esc(t.s||'–')}</td></tr>`}).join('');
     const nameRow=editing?`<p style="margin:0 0 10px"><label class="note" style="color:var(--mute)">Manager name<input type="text" value="${esc(x.m.name)}" data-m="${x.i}" data-f="mname"></label></p>`:'';
     return `<button class="row${x.rank===1?' r1':''}" type="button" aria-expanded="${isOpen}" data-i="${x.i}">
 <span class="rk">${x.rank}</span><span class="nm">${esc(x.m.name)}</span><span class="num">${x.p}</span><span class="num l sm">${x.w}</span><span class="num l sm">${x.l}</span><span class="num sm pc">${pct(x.w,x.l)}</span><span class="num sm gb">${top-x.p||'–'}</span><span class="chev" aria-hidden="true">›</span>
 <span class="bar" aria-hidden="true"><i style="width:${w}%"></i></span></button>`+
-    (isOpen?`<div class="roster">${nameRow}<table><thead><tr><th>Team</th><th class="n">W</th><th class="n">L</th><th class="n">Bonus</th></tr></thead><tbody>${body}<tr class="tot"><td>Total · ${x.p} pts</td><td class="n">${x.w}</td><td class="n">${x.l}</td><td class="n">${x.b}</td></tr></tbody></table></div>`:'');
+    (isOpen?`<div class="roster">${nameRow}<table><thead><tr><th>Team</th><th class="n">W</th><th class="n">L</th><th class="n">Bonus</th><th class="n">Streak</th></tr></thead><tbody>${body}<tr class="tot"><td>Total · ${x.p} pts</td><td class="n">${x.w}</td><td class="n">${x.l}</td><td class="n">${x.b}</td><td></td></tr></tbody></table></div>`:'');
   }).join('');
 }
 function renderHist(){
