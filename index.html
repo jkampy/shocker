@@ -1596,7 +1596,7 @@ function render(){
 }
 function renderHist(){
   const h=data.history||[];
-  $('history').innerHTML=h.map((s,k)=>`<details${k===0?' open':''}><summary><b>${esc(s.season)}</b><span>Champion: ${esc(s.rows[0]?.name||'')}${s.rows[0]?' · '+esc(s.rows[0].pts)+' pts':''}</span></summary>
+  $('history').innerHTML=h.map((s,k)=>`<details><summary><b>${esc(s.season)}</b><span>Champion: ${esc(s.rows[0]?.name||'')}${s.rows[0]?' · '+esc(s.rows[0].pts)+' pts':''}</span></summary>
 <table><thead><tr><th>#</th><th>Manager</th><th class="n">Pts</th><th class="n pc">Win %</th><th class="n">Payout</th></tr></thead><tbody>${s.rows.map((r,i)=>`<tr><td>${i+1}</td><td>${esc(r.name)}</td><td class="n">${esc(r.pts)}</td><td class="n pc">${r.pct!=null?esc(r.pct)+'%':'–'}</td><td class="n">${r.pay?'$'+esc(r.pay):''}</td></tr>`).join('')}</tbody></table></details>`).join('');
 }
 $('rows').addEventListener('click',e=>{
